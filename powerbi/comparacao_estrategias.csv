@@ -1,0 +1,6 @@
+﻿estratégia,alertas,fraudes encontradas,precisão (%),% das fraudes,% do prejuízo
+Regra simples,10963,66,0.6,32.8,10.4
+"Modelo, 100 alertas",100,95,95.0,47.3,30.5
+"Modelo, 200 alertas",200,151,75.5,75.1,57.1
+"Modelo, 500 alertas",500,168,33.6,83.6,63.9
+"Modelo, 1000 alertas",1000,174,17.4,86.6,68.2
