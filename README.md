@@ -17,7 +17,7 @@ I analyzed **283,726 real purchases** in SQL, trained a model in Python, and com
 | Strategy | Alerts | Frauds found | Share of frauds | Alerts that were fraud | Share of losses |
 |---|---|---|---|---|---|
 | Simple rule | 10,963 | 66 | 33% | 0.6% | 10% |
-| Model | 100 | 95 | 47% | 95% | 30% |
+| Model | 100 | 95 | 47% | 95% | 31% |
 | **Model** | **200** | **151** | **75%** | **76%** | **57%** |
 | Model | 500 | 168 | 84% | 34% | 64% |
 | Model | 1,000 | 174 | 87% | 17% | 68% |
@@ -93,7 +93,7 @@ Analisei **283.726 compras reais** em SQL, treinei um modelo em Python e compare
 | Estratégia | Alertas | Fraudes achadas | Parte das fraudes | Alertas que eram fraude | Parte do prejuízo |
 |---|---|---|---|---|---|
 | Regra simples | 10.963 | 66 | 33% | 0,6% | 10% |
-| Modelo | 100 | 95 | 47% | 95% | 30% |
+| Modelo | 100 | 95 | 47% | 95% | 31% |
 | **Modelo** | **200** | **151** | **75%** | **76%** | **57%** |
 | Modelo | 500 | 168 | 84% | 34% | 64% |
 | Modelo | 1.000 | 174 | 87% | 17% | 68% |
